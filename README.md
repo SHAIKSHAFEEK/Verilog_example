@@ -14,3 +14,31 @@ The counter increments on every positive clock edge and resets to zero when the 
 - Positive-edge triggered clock  
 - Synthesizable Verilog code  
 - Testbench for simulation and waveform analysis  
+
+## ▶️ How to Run (Vivado)
+### 1. Open Vivado
+Create a new project → Add RTL and testbench files.
+
+### 2. Run Behavioral Simulation
+Vivado → *Flow Navigator* → **Run Simulation → Run Behavioral Simulation**
+
+### 3. View Waveforms
+Use the Vivado waveform viewer to inspect:
+- Clock transitions  
+- Reset behavior  
+- Counter output (Q[3:0])  
+
+## 🧪 Testbench Details
+The testbench performs:
+- Clock generation  
+- Reset pulse  
+- Continuous monitoring of counter output  
+- Simulation for multiple clock cycles  
+
+## 🛠️ Tools Used
+- **Xilinx Vivado** (Design + Simulation)  
+- **Verilog HDL**  
+
+## 👤 Author
+**SHAIK SHAFEEK**  
+Hayathnagar, Telangana, India
