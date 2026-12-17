@@ -43,5 +43,14 @@ The testbench performs:
 **SHAIK SHAFEEK**  
 Hayathnagar, Telangana, India
 
+## Simulation Output
+
+Below is the waveform of the 4-bit counter simulated in Vivado:
+
 <img width="1895" height="991" alt="image" src="https://github.com/user-attachments/assets/15e28589-fe9b-40ad-b979-5aa9c71afde2" />
+
+##Eloborated Design
+
+<img width="1427" height="742" alt="image" src="https://github.com/user-attachments/assets/22c76329-e19d-4a4a-8ab7-69b494b741d7" />
+
 
