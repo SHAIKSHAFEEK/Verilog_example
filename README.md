@@ -42,3 +42,6 @@ The testbench performs:
 ## 👤 Author
 **SHAIK SHAFEEK**  
 Hayathnagar, Telangana, India
+
+<img width="1895" height="991" alt="image" src="https://github.com/user-attachments/assets/15e28589-fe9b-40ad-b979-5aa9c71afde2" />
+
